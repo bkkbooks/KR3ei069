@@ -1,0 +1,883 @@
+canonical_identifier: bkk:krp/KR3ei069/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ei069/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 評註產科心法
+  identifiers:
+    krp: KR3ei069
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei069.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei069_000-jc.yaml, hash: 'sha256:8dd4fd22d1fecd0b82f09006fad328d0ee14518b61a16feebf5284ef33ab196f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei069_000-jc.markers.yaml, hash: 'sha256:b347836a053b13db7a4aa9d63465756a1a69b11ac58e5d3ef7674d85b5b13924'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d4.h1s1
+    span:
+    - front
+    - 0
+    - 784
+  label: 李序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d5.h1s1
+    span:
+    - front
+    - 784
+    - 1428
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d6.h1s1
+    span:
+    - front
+    - 1428
+    - 1895
+  label: 蔡序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 113
+  label: 小引
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d3.h1s1
+    span:
+    - body
+    - 113
+    - 312
+  label: 續印產科心法之緣起
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.h1s1
+    span:
+    - body
+    - 312
+    - 11783
+  label: 上集
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7d2
+    span:
+    - body
+    - 314
+    - 2988
+  label: 種子門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d2d2
+    span:
+    - body
+    - 317
+    - 818
+  label: 種子方法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d2d3
+    span:
+    - body
+    - 818
+    - 2988
+  label: 種子歌
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7d3
+    span:
+    - body
+    - 2988
+    - 11783
+  label: 胎前門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d2
+    span:
+    - body
+    - 2991
+    - 3853
+  label: 胎產醫法總論
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3.d2d4
+    span:
+    - body
+    - 3418
+    - 3630
+  label: 診孕脈心法
+  type: section
+  level: 4
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3.d2d5
+    span:
+    - body
+    - 3630
+    - 3853
+  label: 診脈定男女心法
+  type: section
+  level: 4
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d3
+    span:
+    - body
+    - 3853
+    - 4034
+  label: 驗胎之法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d4
+    span:
+    - body
+    - 4034
+    - 4363
+  label: 孕婦忌食
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d5
+    span:
+    - body
+    - 4363
+    - 4766
+  label: 藥忌
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d6
+    span:
+    - body
+    - 4766
+    - 5004
+  label: 惡阻
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d7
+    span:
+    - body
+    - 5004
+    - 5659
+  label: 胎動不安
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d8
+    span:
+    - body
+    - 5659
+    - 6274
+  label: 漏胎
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d9
+    span:
+    - body
+    - 6274
+    - 6582
+  label: 半產
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d10
+    span:
+    - body
+    - 6582
+    - 6786
+  label: 子煩
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d11
+    span:
+    - body
+    - 6786
+    - 6894
+  label: 子懸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d12
+    span:
+    - body
+    - 6894
+    - 7001
+  label: 子眩
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d13
+    span:
+    - body
+    - 7001
+    - 7251
+  label: 子癇
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d14
+    span:
+    - body
+    - 7251
+    - 7653
+  label: 子腫
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d15
+    span:
+    - body
+    - 7653
+    - 7855
+  label: 子嗆
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d16
+    span:
+    - body
+    - 7855
+    - 7945
+  label: 子鳴
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d17
+    span:
+    - body
+    - 7945
+    - 8022
+  label: 子喑
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d18
+    span:
+    - body
+    - 8022
+    - 8154
+  label: 子淋
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d19
+    span:
+    - body
+    - 8154
+    - 8553
+  label: 小便不通
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d20
+    span:
+    - body
+    - 8553
+    - 8651
+  label: 孕悲
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d21
+    span:
+    - body
+    - 8651
+    - 8835
+  label: 尿血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d22
+    span:
+    - body
+    - 8835
+    - 8901
+  label: 乳泣
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d23
+    span:
+    - body
+    - 8901
+    - 9118
+  label: 胎不長
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d24
+    span:
+    - body
+    - 9118
+    - 9415
+  label: 熱病防損胎
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d25
+    span:
+    - body
+    - 9415
+    - 9489
+  label: 娠妊傷寒
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d26
+    span:
+    - body
+    - 9489
+    - 9606
+  label: 瘧疾
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d27
+    span:
+    - body
+    - 9606
+    - 9675
+  label: 泄瀉
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d28
+    span:
+    - body
+    - 9675
+    - 9834
+  label: 痢疾
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d29
+    span:
+    - body
+    - 9834
+    - 10256
+  label: 鬼胎
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d30
+    span:
+    - body
+    - 10256
+    - 10488
+  label: 吐血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d31
+    span:
+    - body
+    - 10488
+    - 10543
+  label: 便血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d32
+    span:
+    - body
+    - 10543
+    - 10659
+  label: 大便燥結
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d33
+    span:
+    - body
+    - 10659
+    - 10764
+  label: 孤漿
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d34
+    span:
+    - body
+    - 10764
+    - 10956
+  label: 誤服傷胎之藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d35
+    span:
+    - body
+    - 10956
+    - 11171
+  label: 心痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d36
+    span:
+    - body
+    - 11171
+    - 11249
+  label: 胸腹痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d37
+    span:
+    - body
+    - 11249
+    - 11328
+  label: 腰痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d7.d3d38
+    span:
+    - body
+    - 11328
+    - 11783
+  label: 痰臌似胎案
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.h1s1
+    span:
+    - body
+    - 11783
+    - 23980
+  label: 下集
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8d2
+    span:
+    - body
+    - 11785
+    - 14436
+  label: 臨產門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d2d2
+    span:
+    - body
+    - 11788
+    - 13278
+  label: 臨產事宜方論
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d2d3
+    span:
+    - body
+    - 13278
+    - 13354
+  label: 倒生
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d2d4
+    span:
+    - body
+    - 13354
+    - 13415
+  label: 橫生
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d2d5
+    span:
+    - body
+    - 13415
+    - 13864
+  label: 盤腸生
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d2d6
+    span:
+    - body
+    - 13864
+    - 14436
+  label: 附難產案
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8d3
+    span:
+    - body
+    - 14436
+    - 22062
+  label: 產後門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d4
+    span:
+    - body
+    - 14543
+    - 15235
+  label: 胞衣不下
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d5
+    span:
+    - body
+    - 15235
+    - 15539
+  label: 玉門不閉
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d6
+    span:
+    - body
+    - 15539
+    - 15738
+  label: 心慌自汗
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d7
+    span:
+    - body
+    - 15738
+    - 15995
+  label: 血暈
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d8
+    span:
+    - body
+    - 15995
+    - 16102
+  label: 惡露不下
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d9
+    span:
+    - body
+    - 16102
+    - 16428
+  label: 產後血崩
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d10
+    span:
+    - body
+    - 16428
+    - 16592
+  label: 子宮不收
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d11
+    span:
+    - body
+    - 16592
+    - 16693
+  label: 腸中癢
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d12
+    span:
+    - body
+    - 16693
+    - 16951
+  label: 產後不語
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d13
+    span:
+    - body
+    - 16951
+    - 17124
+  label: 產後發熱
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d14
+    span:
+    - body
+    - 17124
+    - 17513
+  label: 乍寒乍熱與發熱合參
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d15
+    span:
+    - body
+    - 17513
+    - 17590
+  label: 蒸乳
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d16
+    span:
+    - body
+    - 17590
+    - 17674
+  label: 乳少
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d17
+    span:
+    - body
+    - 17674
+    - 17946
+  label: 乳癰
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d18
+    span:
+    - body
+    - 17946
+    - 18350
+  label: 產後心腹諸痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d19
+    span:
+    - body
+    - 18350
+    - 19104
+  label: 腹內癰
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d20
+    span:
+    - body
+    - 19104
+    - 19192
+  label: 呃逆
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d21
+    span:
+    - body
+    - 19192
+    - 19479
+  label: 產後身痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d22
+    span:
+    - body
+    - 19479
+    - 19720
+  label: 產後腰痛
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d23
+    span:
+    - body
+    - 19720
+    - 19875
+  label: 產後驚悸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d24
+    span:
+    - body
+    - 19875
+    - 20168
+  label: 產後發痙
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d25
+    span:
+    - body
+    - 20168
+    - 20630
+  label: 產後顛狂
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d26
+    span:
+    - body
+    - 20630
+    - 21109
+  label: 蓐勞
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d27
+    span:
+    - body
+    - 21109
+    - 21302
+  label: 喘促
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d28
+    span:
+    - body
+    - 21302
+    - 21493
+  label: 鼻中起黑煤
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d29
+    span:
+    - body
+    - 21493
+    - 21760
+  label: 產後舌黑舌枯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d3d30
+    span:
+    - body
+    - 21760
+    - 22062
+  label: 產後咳嗽治法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8d4
+    span:
+    - body
+    - 22062
+    - 23980
+  label: 樸齋治驗案
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei069_jc_000-d8.d4d6
+    span:
+    - body
+    - 23381
+    - 23980
+  label: 附種子方
+  type: section
+  level: 3
+hash: sha256:09d94a3e61a84b2ab844704793f94351c85cccb948ad963d355f4feeeb18c7a0
